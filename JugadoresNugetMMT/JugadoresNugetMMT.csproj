@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>Nuget para sacar jugadores desde XML</Title>
+    <Authors>$(AssemblyName),MMT,Jugadores,Nuget,JugadoresNuget</Authors>
+    <Description>Nuget para sacar jugadores desde XML</Description>
+    <PackageIcon>gallina.jpg</PackageIcon>
+    <PackageTags>MMT;Jugadores;Nuget;JugadoresNuget</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="jugadores.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="jugadores.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\NugetCarsMMT\NugetCarsMMT\gallina.jpg">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
